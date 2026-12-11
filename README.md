@@ -129,7 +129,7 @@ The signal files are commonly distributed as (unfiltered/filtered) allignment in
 samtools merge merged.bam replicate1.bam replicate2.bam replicate3.bam
 ```
 
-> **Note:** The pretrained EpiTADformer models were developed using GM12878 epigenomic signals. We provided top 20 GM12878 features' proccessed files (100bp resolution) (by EpiTADformer required format), which can be download in Zenodo: https://doi.org/10.5281/zenodo.20442355. These includes a experiment per features, which was chosen as best among different labs' experimemts based on attention score analysis from our models.
+> **Note:** The pretrained EpiTADformer models were developed using GM12878 epigenomic signals. We provided top 20 GM12878 features' proccessed files (100bp resolution) (by EpiTADformer required format), which can be download in Zenodo: [https://doi.org/10.5281/zenodo.20560399](https://doi.org/10.5281/zenodo.20560399). These includes a experiment per features, which was chosen as best among different labs' experimemts based on attention score analysis from our models.
 
 
 ### Step 2 - Train models.
