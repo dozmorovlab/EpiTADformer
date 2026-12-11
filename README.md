@@ -135,7 +135,7 @@ samtools merge merged.bam replicate1.bam replicate2.bam replicate3.bam
 ### Step 2 - Train models.
 
 #### Method 1.
-We provide pre-trained EpiTADformer models (.h5) developed using the top 5, top 7, top 10, and top 20 (in order from rank 1 to lower) GM12878 epigenomic features at 100 bp resolution. These models are available for download from Zenodo: [https://doi.org/10.5281/zenodo.20442355](https://doi.org/10.5281/zenodo.20442355).
+We provide pre-trained EpiTADformer models (.h5) developed using the top 5, top 7, top 10, and top 20 (in order from rank 1 to lower) GM12878 epigenomic features at 100 bp resolution. These models are available for download from in Zenodo - '02_2_Trained_models.zip' folder: [https://doi.org/10.5281/zenodo.20560399](https://doi.org/10.5281/zenodo.20560399).
 Using these pre-trained models, users may skip the training dataset generation and model training steps (skip **Steps 2 -1** and **Step 2 - 2**) and proceed directly to **Step 3** – Predict TAD Boundaries for their cell type or genomic dataset of interest.
 
 #### Method 2.
@@ -162,8 +162,8 @@ epitadformer-data_train \
   | Parameter | Description |
   |----------|---------------|
   | `--full_data_dir` | **Require** Directory containing all epigenomic feature files prepared in **Step 1**. |
-  | `--truth_file` | **Require** A file (BED) path containing experimentally validated TAD boundary locations with 3 columns (chr, start, end). User can provide their own groughtruth. Otherwise, EpiTADformer uses preciseTAD groundtruth, which can be download in Zenodo: https://doi.org/10.5281/zenodo.20442355. |
-  | `--peak_dir` | **Require** Overlap Peak Directory: Directory containing BED files folder of genomic regions that overlap strong epigenomic peaks (CTCF, RAD21, SMC3). This folder ('peakOverlap_chr') can be download in Zenodo: https://doi.org/10.5281/zenodo.20442355. |
+  | `--truth_file` | **Require** A file (BED) path containing experimentally validated TAD boundary locations with 3 columns (chr, start, end). User can provide their own groughtruth. Otherwise, EpiTADformer uses preciseTAD groundtruth, which can be download in Zenodo - '02_1_Data_train_prepare.zip' folder: [https://doi.org/10.5281/zenodo.20560399](https://doi.org/10.5281/zenodo.20560399). |
+  | `--peak_dir` | **Require** Overlap Peak Directory: Directory containing BED files folder of genomic regions that overlap strong epigenomic peaks (CTCF, RAD21, SMC3). This folder ('peakOverlap_chr') can be download in Zenodo - '02_1_Data_train_prepare.zip' folder: [https://doi.org/10.5281/zenodo.20560399](https://doi.org/10.5281/zenodo.20560399). |
   | `--save_dir` | **Require** Directory where generated `.pkl` datasets will be saved. |
   | `--target_chrs` | **Require** Chromosomes included in dataset generation. |
   | `--bin_size` | Genomic bin size used in the signal tracks. Default: `100`. |
